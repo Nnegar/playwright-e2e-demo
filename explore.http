@@ -1,0 +1,5 @@
+@base_url = https://jsonplaceholder.typicode.com
+
+
+### Get paginated comments
+GET {{base_url}}/comments?_page=2&_limit=10
